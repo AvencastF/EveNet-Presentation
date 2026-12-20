@@ -1,0 +1,5 @@
+import '../shared/styles/main.css'
+import '../shared/styles/animations.css'
+import '../shared/styles/base.css'
+import './styles/hp.css'
+import '../shared/brand/evenet/evenet.css'
