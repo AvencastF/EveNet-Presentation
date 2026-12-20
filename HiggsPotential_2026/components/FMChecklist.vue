@@ -3,10 +3,10 @@
 // proved: ticks drawn one by one, with the evidence.
 const props = defineProps({ proved: { type: Boolean, default: false }, big: { type: Boolean, default: false } })
 const items = [
-  { c: 'Broad data', where: 'tested by: the pretraining sample', proof: '500 million simulated events from ten processes, with a generic detector' },
-  { c: 'Pretrained once, mostly self-supervised', where: 'tested by: the pretraining', proof: 'hide parts of each event and recover them, no labels; alone, 7.4σ on real CMS data' },
-  { c: 'Adapted to many tasks, with little data', where: 'tested by: 121 searches with few examples; neutrino inference', proof: '121 searches: +50% sensitivity over scratch, 3× faster; neutrinos with 1.5% of the data: 3.88%, against 5.58% from scratch' },
-  { c: 'Generalises beyond its pretraining', where: 'tested by: a signal it never saw; real CMS data', proof: 'unseen exotic Higgs decay: 4.1, against 1.4 for the specialised SPANet; real CMS data: 7.6σ, against 1.5σ from scratch' },
+  { c: 'Broad pretraining data', where: 'tested by: the pretraining sample', proof: '500 million simulated events from ten processes, with a generic detector' },
+  { c: 'Pretrained once: self-, then physics-supervised', where: 'tested by: the pretraining', proof: 'self-supervised stage alone: 7.4σ on CMS data; the supervised stage is what helps neutrino inference' },
+  { c: 'Adapts to many tasks with little data', where: 'tested by: 121 searches with few examples; neutrino inference', proof: '121 searches: +50% sensitivity over scratch, 3× faster; neutrinos with 1.5% of the data: 3.88%, against 5.58% from scratch' },
+  { c: 'Transfers beyond its pretraining', where: 'tested by: a signal it never saw; real CMS data', proof: 'unseen exotic Higgs decay: 4.1, against 1.4 for the specialised SPANet; real CMS data: 7.6σ, against 1.5σ from scratch' },
 ]
 </script>
 

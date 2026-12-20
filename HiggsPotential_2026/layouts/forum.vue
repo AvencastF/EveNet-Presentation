@@ -28,11 +28,12 @@ header :deep(h1) { margin:0; font-size:30px; line-height:1.14; font-weight:620; 
 .forum :deep(h2) { margin:0 0 5px; padding:0; font-size:17px; line-height:1.25; font-weight:680; letter-spacing:-.012em; color:var(--gold); }
 .forum :deep(ul + h2), .forum :deep(p + h2) { margin-top:12px; }
 .forum :deep(ul) { list-style:none; margin:0; padding:0; }
-.forum :deep(ul > li) { position:relative; padding-left:17px; margin:0 0 4px; font-size:15.5px; line-height:1.32; font-weight:450; }
+.forum :deep(ul > li) { position:relative; padding-left:17px; margin:0 0 9px; font-size:15.5px; line-height:1.32; font-weight:400; color:var(--fg-1); }
 .forum :deep(ul > li::before) { content:''; position:absolute; left:2px; top:.5em; width:6px; height:6px; border-radius:50%; background:var(--gold); }
-.forum :deep(ul ul) { margin:3px 0 0; }
-.forum :deep(ul ul > li) { padding-left:15px; margin:0 0 1px; font-size:13.5px; line-height:1.3; font-weight:400; color:var(--fg-1); }
-.forum :deep(ul ul > li::before) { left:2px; top:.62em; width:6px; height:1.5px; border-radius:0; background:var(--muted); }
+.forum :deep(ul ul) { margin:2px 0 0; }
+.forum :deep(ul ul strong) { color:var(--fg-1); font-weight:600; }
+.forum :deep(ul ul > li) { padding-left:15px; margin:0 0 1px; font-size:13.5px; line-height:1.3; font-weight:400; color:var(--muted); }
+.forum :deep(ul ul > li::before) { left:2px; top:.62em; width:6px; height:1.5px; border-radius:0; background:rgba(154,163,175,.55); }
 .forum :deep(strong) { font-weight:700; color:var(--ink); }
 .forum :deep(em) { font-style:normal; font-weight:650; color:var(--gold); }
 .forum :deep(p) { margin:0; }

@@ -20,11 +20,11 @@ clicks: 2
 </style>
 
 <!--
-Why build an event-level foundation model? Two limits we kept meeting in Higgs analyses.
+So the event level is where a model can be used today. Now why we wanted one: two limits we kept meeting in Higgs analyses.
 
-From the Higgs pair search: every channel and every mass hypothesis trains its own classifier, and some have very few simulated signal events. Repeated work, and a cap on the sensitivity.
+From the Higgs pair search: every channel and every mass hypothesis trains its own classifier, some with very few simulated signal events. Repeated work, and a cap on the sensitivity.
 
-From spin and quantum-state measurements, for example in top pairs or H to WW: the neutrinos escape, so the event is under-constrained, and poor estimates blur the observable.
+From spin and quantum-state measurements, in top pairs or H to WW: the neutrinos escape, the event is under-constrained, and poor estimates blur the observable.
 
 [click] So two questions. What can we learn once and reuse across analyses? What can we infer from incomplete observations?
 

@@ -31,13 +31,13 @@ import { fmLeaves } from '../data/hepFmLeaves.js'
 </style>
 
 <!--
-This is the field as a tree: 67 papers, each leaf one paper at its arXiv date. The trunk is the common idea, pretraining once on physics data; the rings are years, 2024 inside, 2026 outside; the four boughs are what the model sees. Sources: the HEP ML Living Review, which stops around June 2026, and arXiv searches to December. General vision-language models fine-tuned on detector images are left out; hollow leaves are studies about foundation models, such as scaling laws, rather than new models.
+The field as a tree: 67 papers, one leaf each at its arXiv date. Rings are years, 2024 inside; the four boughs are what the model sees: raw detector, jets, whole events, and transfers beyond HEP. Hollow leaves are studies, not new models. Sources: the Living Review and arXiv to December.
 
-[click] 2024: almost all jet models. OmniJet-alpha, OmniLearn, masked particle modelling, RS3L, Sophon; on the event side PECM and Bumblebee.
+2024: almost all jet models, such as OmniJet-alpha and OmniLearn.
 
-[click] 2025: the jet branch keeps growing, JEPA-style and renormalisation-group-inspired pretraining; the detector branch starts: FM4NPP for TPC hits, CaloDiT-2 for calorimeters, Panda for liquid argon.
+[click] 2025: jets keep growing, and the detector branch starts, with calorimeter and TPC models.
 
-[click] 2026: the outer ring is the densest. Eleven new raw-detector models: calorimeters, DIRC, neutrino telescopes, full-event tracking with AlphaHits. Ten new event-level models: EveNet, OmniX, event tokenisation on ATLAS events, BESIII event models, a trigger-level model. And the first transfers out of HEP, to cosmology, molecules and neutrino physics. Jet studies have turned to scaling laws.
+[click] 2026: the densest ring. Eleven new raw-detector models and ten event-level ones, including EveNet; and the first transfers out of HEP.
 
-[click] The event branch is where analyses live, and it is the youngest; this is where EveNet sits, and what the second half is about.
+[click] The event branch is where analyses live, and it is the youngest. That is where EveNet sits.
 -->

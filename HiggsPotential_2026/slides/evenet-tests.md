@@ -20,11 +20,13 @@ Public datasets and published methods: we change <strong>only the model</strong>
 </style>
 
 <!--
-Four downstream tests, chosen to ask different things of the model.
+Four tests of exactly the sentence from Part I: pretrain once, fine-tune per analysis, and see whether it transfers.
 
-How the tests are built matters: we did not design our own benchmarks. Each time we took a public dataset and a published method, kept the procedure, and replaced only the model. That isolates what the model contributes.
+We did not design our own benchmarks. Each time we took a public dataset and a published method, kept the procedure, and replaced only the model. That isolates what the model contributes.
 
-One: an exotic Higgs decay, H to aa to 4b, a signal that appears nowhere in pretraining. Two: a resonance search at 121 mass hypotheses, X to YH to bb WW, few signal events each, with full CMS detector simulation and pile-up, not our fast simulation. Both test the first question: learn once, reuse. Three: real CMS collision data, while the model saw only simulation. Four: spin correlations in dileptonic ttbar, with two invisible neutrinos: the second question.
+One: a resonance search at 121 mass hypotheses, few signal events each, on full CMS simulation with pile-up, not our fast simulation. Two: real CMS collision data, while the model saw only simulation. Three: an exotic Higgs decay that appears nowhere in pretraining, against a network specialised for this topology. Four: spin correlations in dileptonic ttbar, with two invisible neutrinos.
 
-[click] Headline numbers, pretrained model against the reference: 1.4 to 4.1 in sensitivity; plus 20 percent over boosted trees across the grid; 7.6 sigma against 6.4 in data; and 5.3 to 3.3 percent precision. I go through them in turn.
+Tests one and three answer the first question, learn once and reuse; test four the second, infer what we cannot see; test two answers the transfer criterion from Part I, real data.
+
+[click] The results, which I now take in turn.
 -->

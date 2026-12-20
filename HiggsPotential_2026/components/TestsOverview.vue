@@ -12,7 +12,7 @@ const tests = [
   { tag: 'Q1', data: 'fast simulation', title: 'Exotic Higgs decay', f: 'H\\to aa\\to 4b',
     asks: 'A signal never seen in pretraining', how: 'Fine-tune as a signal-against-background classifier', heads: [['cls', 'Classification']], metric: 'Sensitivity (max SIC)', better: '↑ better',
     rows: [['SPANet', 1.4, '1.4'], ['No pretraining', 1.6, '1.6'], ['EveNet-Full', 4.1, '4.1']], max: 4.4, gain: '2.9×', vs: 'SPANet', refs: [['Commun. Phys. 7 (2024) 139', 'https://doi.org/10.1038/s42005-024-01627-4'], ['SIC: JHEP 04 (2011) 069', 'https://doi.org/10.1007/JHEP04(2011)069']] },
-  { tag: 'Q2, QE', data: 'fast simulation', title: 'Quantum entanglement', f: 't\\bar t\\to b\\ell\\nu\\,b\\ell\\nu',
+  { tag: 'Q2', data: 'fast simulation', title: 'Quantum entanglement', f: 't\\bar t\\to b\\ell\\nu\\,b\\ell\\nu',
     asks: 'Precision when two neutrinos are invisible', how: 'Match the jets, sample the neutrinos, measure the spins', heads: [['asg', 'Assignment'], ['sup', 'Supervised generation']], metric: 'Uncertainty on Δ', better: '↓ better',
     rows: [['Published', 5.26, '5.26%'], ['No pretraining', 3.44, '3.44%'], ['EveNet-Full', 3.33, '3.33%']], max: 5.7, gain: '−37%', vs: 'published method', refs: [['Eur. Phys. J. C 82 (2022) 285', 'https://doi.org/10.1140/epjc/s10052-022-10245-9']] },
 ]

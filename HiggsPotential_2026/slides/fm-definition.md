@@ -40,7 +40,7 @@ clicks: 2
 
 ::message::
 
-The test is **transfer**: one pretrained model has to beat task-specific training on distinct tasks and detectors
+The test is **transfer**: one pretrained model must beat task-specific training across tasks, detectors and **real data**
 
 <style>
 :global(.fmc .body) { margin-top:8px; }
@@ -59,11 +59,11 @@ The test is **transfer**: one pretrained model has to beat task-specific trainin
 </style>
 
 <!--
-A fair question: is this not just a transformer? The architecture is not what makes a foundation model. The definition, from the Stanford group that coined the term: trained on broad data, generally with self-supervision at scale, and adaptable to a wide range of downstream tasks.
+Is this not just a transformer? The architecture is not what makes a foundation model. The definition, from the Stanford group that coined the term: broad data, self-supervision at scale, adapted to a wide range of downstream tasks.
 
-Left, the usual way in our analyses: for each task, its own data and a network trained from scratch. One model per task, nothing shared, even if that network is a transformer.
+Left, our usual way: for each task its own data and a network trained from scratch, even if that network is a transformer.
 
-[click] A foundation model can use exactly the same kind of network. The difference is how it is trained and used: broad data, pretrained once, adapted to many tasks with little data.
+[click] A foundation model can use the same kind of network. The difference is how it is trained and used: pretrained once on broad data, then adapted with little data.
 
-[click] So what should a HEP foundation model have to show? Broad pretraining data; pretraining done once, and here is a real open question. In industry, labelled data is scarce, so foundation models self-supervise because they have to. In HEP that is not our situation: simulation gives us truth labels for free. So it is not known a priori whether pure self-supervision is the right choice; in EveNet we found that self-supervision plus physics supervision works best, and I will come back to that. Then: adaptation to many tasks with little data; and transfer beyond what it saw: new signals, new detectors, and real data. Keep these four in mind; I will use them to read the literature and to test EveNet.
+[click] What a HEP foundation model has to show. Broad pretraining data. Pretrained once, and here is an open question: industry self-supervises because labels are scarce; in HEP, simulation gives labels for free. In EveNet, self-supervision plus physics supervision works best. Adapts to many tasks with little data. And transfers beyond its pretraining: new signals, new detectors, above all real data. I will use these four to test EveNet.
 -->

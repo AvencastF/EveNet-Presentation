@@ -59,7 +59,7 @@ Pretrained only on simulation, it **works on real data**: <LaTeX formula="7.6\,\
 <!--
 Test two: is a model pretrained only on simulation of any use on real collisions?
 
-CMS Open Data: real dimuon events, and we look for the Upsilon produced inside jets, with non-isolated muons. The background is enormous; in the plain spectrum the Upsilon is a 1.6 sigma hint, and no simulation is used at all. This is a published weakly supervised analysis; we keep its data and strategy and replace the model.
+CMS Open Data: real dimuon events, looking for the Upsilon produced inside jets, with non-isolated muons. The background is enormous; in the plain spectrum the Upsilon is a 1.6 sigma hint. This is a published weakly supervised analysis, meaning the classifier is trained data against data, with no signal model and no simulation. We keep its data and strategy and replace the model.
 
 We choose a signal window, with sidebands on either side.
 
@@ -69,5 +69,5 @@ We choose a signal window, with sidebands on either side.
 
 [click] A classifier separates real window events from generated ones; its output weights each event. The background is suppressed and the peaks appear.
 
-Pretrained EveNet: 7.6 sigma, against 6.4 for the published analysis. From scratch, the same network gives 1.5. A model of this size is usable on this little data only because it was pretrained. This is a rediscovery, not a discovery, but it is real data.
+Pretrained EveNet: 7.6 sigma, against 6.4 for the published analysis. The self-supervised stage alone already gives 7.4. From scratch, the same network gives 1.5. This is a rediscovery, not a discovery, but it is real data.
 -->

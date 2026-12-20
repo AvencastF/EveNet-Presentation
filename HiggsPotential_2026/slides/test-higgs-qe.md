@@ -35,7 +35,7 @@ cols: 1fr 1fr
 
 ::message::
 
-**2.9×** the sensitivity of a specialised network on an unseen signal; **3.33%** on <LaTeX formula="\Delta" /> against 5.26% published, from **physics-supervised** pretraining
+**2.9×** a specialised network on an unseen signal; on <LaTeX formula="\Delta" />, **3.9% with 1.5% of the training events** against 5.6% from scratch
 
 <style>
 :global(.hqe .body) { padding-top:12px !important; }
@@ -50,13 +50,13 @@ cols: 1fr 1fr
 </style>
 
 <!--
-Two tests on one page.
+Back to simulation for the two Higgs-physics questions.
 
-Left: a Higgs decay the model never saw, H to aa to four b quarks, with a 30 GeV pseudoscalar. The reference is SPANet, a transformer designed and trained for exactly this topology. SPANet reaches a sensitivity of 1.4, the same network as ours from scratch 1.6, pretrained EveNet 4.1: almost three times the specialised model. And with ten thousand training events it already beats both baselines trained on three hundred thousand.
+Left: a Higgs decay the model never saw, H to aa to four b, with a 30 GeV pseudoscalar. The reference is SPANet, a transformer designed and trained for exactly this topology: 1.4. The same network as ours from scratch: 1.6. Pretrained EveNet: 4.1, almost three times the specialised model.
 
-The table is a lesson for how we build ML in analyses. Physicists add auxiliary tasks to help a classifier: which jets come from which a, or which objects form a resonance. From scratch that helps a lot, plus 42 and plus 62 percent. After pretraining the gain is small: the representation already knows the event structure.
+The table, in one sentence: from scratch, auxiliary tasks add 40 to 60 percent; after pretraining, 2 to 10. The representation already has the event structure.
 
-Right: dileptonic top pairs, where two neutrinos escape. The assignment head pairs the b jets with the leptons, the generative head samples both neutrino momenta, and with the event completed we rebuild the tops and measure Delta; greater than zero means entangled. Data and evaluation are those of the published benchmark; only the reconstruction is ours.
+Right: dileptonic top pairs, two neutrinos escape. The assignment head pairs b jets with leptons, the generative head samples both neutrinos, we rebuild the tops and measure Delta; greater than zero means entangled. Data and evaluation are those of the published benchmark.
 
-Precision on Delta: 3.3 percent, against 5.3 for the published method; and five times more stable under detector calibration shifts. The grey curve, self-supervised pretraining only, does not help here: the gain comes from the supervised stage, where the model learned neutrino inference from simulation truth. In physics, unlike language, we have exact labels in simulation, and we should use them.
+Most of the step from 5.3 to 3.4 percent is the method: sampling the neutrinos. What pretraining adds is data efficiency: with 1.5 percent of the training events, 3.9 against 5.6 from scratch. And only the supervised stage gives that; the grey curve, self-supervision alone, does not.
 -->

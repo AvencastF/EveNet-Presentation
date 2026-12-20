@@ -51,11 +51,11 @@ Pretraining pays where **simulated signal is scarce**, and survives a change fro
 </style>
 
 <!--
-Test one is the situation of every resonance search: many related hypotheses, little simulated signal for each.
+Test one is the situation of every resonance search: many related hypotheses, little simulated signal for each. It is the structure of the resonant HH and SH searches: X to YH, one classifier per mass point.
 
-X to YH to bb WW, scanned over 121 mass combinations, each with one to ten thousand signal events, and CMS full simulation with pile-up, so both the signal and the detector are new to the model. We fine-tune the one pretrained model 121 times, one classifier per mass point, as an analysis would.
+X to YH to bb WW over 121 mass combinations, one to ten thousand signal events each, on CMS full simulation with pile-up: both the signal and the detector are new to the model. We fine-tune the one pretrained model 121 times, as an analysis would.
 
-Each point is one mass hypothesis; the height is the sensitivity, the maximum significance improvement. Dark blue is pretrained EveNet; orange the same network from scratch; green and pink boosted trees on engineered features and TabPFN. The strip below shows the best method at each point: almost entirely blue.
+Each point is one mass hypothesis; the height is the maximum significance improvement. Dark blue is pretrained EveNet; orange the same network from scratch; green and pink boosted trees and TabPFN. The strip below shows the best method at each point: almost entirely blue.
 
-On average, 50 percent better than the same network from scratch, 20 percent better than boosted trees, 10 percent better than TabPFN, in a third of the training steps. Note: without pretraining, the transformer loses to the boosted trees. The architecture alone does not win; the pretraining does.
+On average 50 percent better than from scratch, 20 percent better than boosted trees, 10 percent better than TabPFN, in a third of the training steps. Without pretraining, the transformer loses to boosted trees: the architecture alone does not win.
 -->

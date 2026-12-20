@@ -55,7 +55,7 @@ const max = 26
 
 ::message::
 
-This talk: **foundation models on physics data**; agents can call them as tools, so the two families meet
+This talk: **foundation models on physics data**, the gold family
 
 <style>
 :global(.lit .body) { align-items:stretch; }
@@ -84,11 +84,11 @@ This talk: **foundation models on physics data**; agents can call them as tools,
 </style>
 
 <!--
-Before the details, the size of the field. The source is the HEP ML Living Review, the community's curated list; its section for foundation models, LLMs and agents has 79 entries, and the review froze its coverage at 1 June this year, so anything later is not in these counts; I add later papers from arXiv on the next slide. They fall into two families.
+The size of the field, from the HEP ML Living Review, the community's curated list. Its section on foundation models, LLMs and agents has 79 entries; its coverage froze on 1 June this year. Two families.
 
-Blue: language models and agents. They read and write text and code. Xiwu from IHEP is a language model for HEP; Dr.Sai is an agent that runs real analyses at BESIII; there are agents that perform a full experimental analysis autonomously, and benchmarks to test them. This family exploded: two papers in 2024, eleven in 2025, twenty-four in the first five months of 2026.
+Blue: language models and agents, which read and write text and code; from IHEP, Xiwu, and Dr.Sai running analyses at BESIII. This family exploded: two papers in 2024, eleven in 2025, twenty-four in the first five months of 2026.
 
-Gold: foundation models that learn from the physics data itself, at detector, jet or event level, and some that transfer beyond colliders. Steadier, around ten a year.
+Gold: models that learn from the physics data itself. It looks flat here only because the review stops in June and is not complete; the full count is on the next slide, and it is not flat.
 
-This talk is about the gold family. But they meet: an agent can call a physics foundation model as a tool.
+This talk is about the gold family.
 -->

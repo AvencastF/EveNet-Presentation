@@ -22,7 +22,7 @@ const plugs = [
   {
     key: 'jet', at: 2, name: 'Jet', n: 28, color: '#b6a3ea',
     sees: 'particle-flow constituents',
-    now: 'the mature hub: many tasks, first CMS open-data tests',
+    now: 'the most mature: many tasks, first CMS open-data tests',
     gates: ['calibrate the tagger in data', 'validate'],
   },
   {

@@ -17,18 +17,18 @@ The data chain of an LHC experiment, paper counts from the tree on the previous 
 
 ::message::
 
-Event-level inputs are **already calibrated**: a phenomenology model can go into a **real ATLAS or CMS analysis now**
+Event-level inputs are **already calibrated**: a model pretrained on fast simulation can be **fine-tuned and tested inside a real analysis today**
 
 <!--
-Let me put the tree onto the data chain of an experiment, because that is where the levels really differ.
+Let me put the tree onto the data chain of an experiment. Signals become reconstructed particles and jets, then calibrated objects with their systematic variations: that is what analyses use.
 
-An experiment turns detector signals into reconstructed particles and jets, then calibrates them and identifies objects; what analyses use are analysis-ready objects: calibrated leptons, jets, b-tags, missing momentum, each with its systematic variations.
+Raw-detector models read the first step: hits, cells, waveforms. Twenty papers. To use one, it has to live inside the reconstruction software, be recalibrated and validated: years of experiment work.
 
-[click] Raw-detector models read the very first step: hits, cells, waveforms. Twenty papers; in 2026 the first transfers across detectors. But to use one in physics it has to live inside the reconstruction software, be recalibrated and validated. That is years of experiment work.
+[click] Jet models read particle-flow constituents. Twenty-eight papers, the most mature level. A new tagger needs its own calibration in data before anyone trusts it.
 
-[click] Jet models read particle-flow constituents. Twenty-eight papers, the most mature level: many tasks, first tests on CMS open data. To use a new tagger in an analysis, it needs its own calibration in data, scale factors, before anyone can trust it.
+[click] Event-level models read what analyses already read: calibrated objects. Sixteen papers, the newest level.
 
-[click] Event-level models read what analyses already read: the calibrated objects. Sixteen papers, the newest level, and few of them test many tasks on real data.
+[click] That is the key difference: their inputs already carry the experiment's calibrations and systematics. A model pretrained on fast simulation can be fine-tuned on the experiment's simulation and tested inside a real analysis today, with the validation every analysis does anyway.
 
-[click] And this is the key difference. Their inputs already carry the experiment's calibrations and systematic variations. So a model built in a phenomenology study, on fast simulation, can be fine-tuned on the experiment's own simulation and used in a real ATLAS or CMS analysis now, with the standard validation every analysis does anyway. That is what makes the event level testable today, and that is the case I will make with EveNet: pretrained on fast simulation, then used on CMS full simulation, on CMS open data, and now in an ATLAS analysis.
+So the idea of this talk: pretrain once on simulation, fine-tune per analysis; it should transfer to new signals, to full simulation and to real data, and at event level you can use it now. That is a claim; the second half is the test of it.
 -->
