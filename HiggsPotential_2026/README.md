@@ -26,24 +26,23 @@ Part I, foundation models in HEP (slides 2 to 6, about 35% of the time)
 3. What makes a HEP foundation model: definition and four criteria (`ScratchVsFM`)
 4. The HEP literature: two families, per-year counts from the HEP ML Living Review
 5. Foundation models on HEP data, 2024 to 2026 (`FMGrowthTree`, data in `data/hepFmLeaves.js`; clicks grow one year each, last click lights the event bough)
-6. Where the field stands: four representation levels
+6. Where the models sit in an LHC analysis (`DeployChain`)
 
-Part II, EveNet (slides 7 to 19)
+Part II, EveNet (slides 7 to 18)
 
 7. What our Higgs analyses were asking for (`EveNetReveal`)
-8. Input: one collision event
+8. What the model sees: one collision event
 9. Architecture
-10. Discriminative heads
-11. Generative heads
-12. Pretraining
-13. Four downstream tests
-14. Test 1: 121-point mass grid, CMS full simulation
-15. Test 2: unseen exotic Higgs decay against SPANet, and the auxiliary-head ablation
-16. Test 3: CMS Open Data resonance rediscovery
-17. Test 4: neutrinos and top-quark entanglement
-18. Lessons for ML in HEP, back to the four criteria
-19. Summary and outlook
-20. Thank you
+10. Five task heads: three that read the event, then two generative heads (one slide, five clicks)
+11. Pretraining
+12. Four tests of one pretrained EveNet
+13. Test 1: mass grid search, CMS full simulation
+14. Test 2: real collision data, CMS Open Data resonance rediscovery
+15. Tests 3 and 4: exotic Higgs decay against SPANet with the auxiliary-head ablation, and top-quark entanglement
+16. Lessons for ML in HEP, back to the four criteria
+17. Why high-energy physics, and the next step: learning how particles interact with matter (`FieldMoment`, `HepAdvantage`)
+18. Summary and outlook
+19. Thank you
 
 ## Sources
 

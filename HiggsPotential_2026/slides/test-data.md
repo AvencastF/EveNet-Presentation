@@ -4,7 +4,7 @@ part: 2
 clicks: 3
 ---
 
-# Test 3: real collision data
+# Test 2: real collision data
 
 ::subtitle::
 
@@ -57,7 +57,7 @@ Pretrained only on simulation, it **works on real data**: <LaTeX formula="7.6\,\
 </style>
 
 <!--
-Test three: is a model pretrained only on simulation of any use on real collisions?
+Test two: is a model pretrained only on simulation of any use on real collisions?
 
 CMS Open Data: real dimuon events, and we look for the Upsilon produced inside jets, with non-isolated muons. The background is enormous; in the plain spectrum the Upsilon is a 1.6 sigma hint, and no simulation is used at all. This is a published weakly supervised analysis; we keep its data and strategy and replace the model.
 

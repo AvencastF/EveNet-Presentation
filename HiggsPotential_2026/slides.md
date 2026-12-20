@@ -57,10 +57,6 @@ src: ./slides/evenet-heads.md
 ---
 
 ---
-src: ./slides/evenet-generative.md
----
-
----
 src: ./slides/evenet-pretraining.md
 ---
 
@@ -73,19 +69,19 @@ src: ./slides/test-grid.md
 ---
 
 ---
-src: ./slides/test-unseen.md
----
-
----
 src: ./slides/test-data.md
 ---
 
 ---
-src: ./slides/test-neutrinos.md
+src: ./slides/test-higgs-qe.md
 ---
 
 ---
 src: ./slides/lessons.md
+---
+
+---
+src: ./slides/hep-direction.md
 ---
 
 ---
