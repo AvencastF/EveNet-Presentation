@@ -26,8 +26,9 @@ clicks: 2
 
 - **Broad pretraining data**
   - many processes and final states, not one benchmark sample
-- **Pretrained once**, mostly without labels
-  - labels are expensive; simulation truth is a bonus, not a must
+- **Pretrained once**: with labels, or without? <span class="q">open</span>
+  - industry self-supervises because labelled data is scarce; in HEP, simulation gives truth labels for free
+  - which pretraining is better is not settled; <span class="evenet-wordmark">EveNet</span>: self-supervised **plus** supervised works best
 - **Adapts to many tasks with little data**
   - classification, reconstruction, generation, anomaly detection
 - **Transfers beyond its pretraining**
@@ -39,10 +40,13 @@ clicks: 2
 
 ::message::
 
-The test is **transfer**: one pretrained model has to beat task-specific training across distinct tasks, processes and detectors
+The test is **transfer**: one pretrained model has to beat task-specific training on distinct tasks and detectors
 
 <style>
 :global(.fmc .body) { margin-top:8px; }
+:global(.slidev-layout.forum.fmc) { padding-bottom:12px; }
+:global(.fmc .message) { margin-top:30px; padding-top:13px; }
+.q { display:inline-block; margin-left:4px; padding:0 7px; border:1px solid var(--gold); border-radius:9px; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; line-height:17px; vertical-align:2px; color:var(--gold); }
 .def { margin:2px 0 0; padding:7px 16px; font-size:15.5px; line-height:1.35; color:var(--ink); border-left:3px solid var(--gold); background:linear-gradient(90deg, rgba(230,189,110,.08), transparent 80%); }
 .def span { display:block; font-size:10.5px; font-weight:650; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
 .def span a { color:var(--muted) !important; border:0 !important; }
@@ -61,5 +65,5 @@ Left, the usual way in our analyses: for each task, its own data and a network t
 
 [click] A foundation model can use exactly the same kind of network. The difference is how it is trained and used: broad data, pretrained once, adapted to many tasks with little data.
 
-[click] So what should a HEP foundation model have to show? Broad pretraining data; pretraining done once, mostly without labels; adaptation to many tasks with little data; and transfer beyond what it saw: new signals, new detectors, and real data. Keep these four in mind; I will use them to read the literature and to test EveNet.
+[click] So what should a HEP foundation model have to show? Broad pretraining data; pretraining done once, and here is a real open question. In industry, labelled data is scarce, so foundation models self-supervise because they have to. In HEP that is not our situation: simulation gives us truth labels for free. So it is not known a priori whether pure self-supervision is the right choice; in EveNet we found that self-supervision plus physics supervision works best, and I will come back to that. Then: adaptation to many tasks with little data; and transfer beyond what it saw: new signals, new detectors, and real data. Keep these four in mind; I will use them to read the literature and to test EveNet.
 -->

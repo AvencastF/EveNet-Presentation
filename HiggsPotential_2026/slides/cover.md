@@ -6,15 +6,15 @@ transition: fade
 <NJUChapterScene scene="foundation" />
 
 <div class="cover">
-  <p class="cover-kicker">Plenary: AI</p>
+  <p class="cover-kicker">Higgs Potential 2026</p>
   <h1 class="cover-title">Foundation Models<br>in High Energy Physics</h1>
-  <p class="cover-lead">The landscape at the LHC, and <span class="evenet-wordmark">EveNet</span>: an event-level foundation model</p>
+  <p class="cover-lead"><span class="evenet-wordmark">EveNet</span>: an event-level foundation model</p>
 
   <div class="cover-divider neon-hr" />
 
   <p class="cover-author">Yulei Zhang</p>
   <p class="cover-affil">University of Washington</p>
-  <p class="cover-meta">Higgs Potential 2026, IHEP Beijing, 21 December 2026</p>
+  <p class="cover-meta">IHEP Beijing, 21 December 2026</p>
 
   <div class="cover-identity">
     <img src="/evenet-logo-gold.svg" class="cover-emblem" alt="EveNet emblem">
