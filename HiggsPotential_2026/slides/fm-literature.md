@@ -7,7 +7,7 @@ cols: 1fr 1.08fr
 
 <script setup>
 // HEP ML Living Review, section "Foundation models, LLMs and agents" (coverage frozen 1 June 2026, 79 entries).
-// Each title classified by hand; a few unclear entries are left out. Approximate counts.
+// Each title classified by hand; 10 entries fitting neither family are left out (totals per arXiv year 11, 29, 39). Re-checked 20 Dec 2026.
 const years = [
   { y: '2024', a: 2, f: 9 },
   { y: '2025', a: 11, f: 13 },
@@ -17,6 +17,10 @@ const max = 26
 </script>
 
 # The HEP literature: two families, growing fast
+
+::top::
+
+<p class="srcline"><span>Source</span><a href="https://iml-wg.github.io/HEPML-LivingReview/#foundation-models-llms-agents" target="_blank" rel="noopener noreferrer">HEP ML Living Review</a> (iml-wg.github.io/HEPML-LivingReview): coverage frozen at <b>1 June 2026</b>, read 20 December 2026</p>
 
 ::left::
 
@@ -31,7 +35,7 @@ const max = 26
       <p class="f"><i :style="{ width: r.f / max * 100 + '%' }"></i><b>{{ r.f }}</b></p>
     </div>
   </div>
-  <p class="note">Section “Foundation models, LLMs, agents”, coverage to 1 June 2026, 79 entries; titles classified by hand, approximate</p>
+  <p class="note">79 entries, classified by title by hand; 10 fitting neither family not shown</p>
 </div>
 
 ::right::
@@ -55,14 +59,18 @@ This talk: **foundation models on physics data**; agents can call them as tools,
 
 <style>
 :global(.lit .body) { align-items:stretch; }
+.srcline { margin:0; padding:5px 12px; font-size:12.5px; line-height:1.35; color:var(--fg-1); border-left:3px solid var(--blue); background:linear-gradient(90deg, rgba(147,189,232,.08), transparent 80%); }
+.srcline span { margin-right:9px; font-size:10.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+.srcline a { color:var(--blue); font-weight:650; text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--blue) 45%, transparent); }
+.srcline b { color:var(--ink); }
 :global(.lit .right) { padding-left:30px; border-left:1px solid var(--hairline); }
-.bars { display:flex; flex-direction:column; gap:15px; margin-top:12px; }
+.bars { display:flex; flex-direction:column; gap:11px; margin-top:8px; }
 .key { display:flex; gap:22px; font-size:13px; color:var(--fg-1); }
 .key span { display:flex; align-items:center; gap:7px; }
 .key i { width:14px; height:9px; border-radius:2px; }
 .ka i, .a i { background:linear-gradient(90deg, rgba(134,182,230,.55), var(--blue)); }
 .kf i, .f i { background:linear-gradient(90deg, rgba(230,189,110,.55), var(--gold)); }
-.yr { display:grid; grid-template-columns:78px 1fr; align-items:center; gap:12px; padding-bottom:12px; border-bottom:1px solid var(--hairline); }
+.yr { display:grid; grid-template-columns:78px 1fr; align-items:center; gap:12px; padding-bottom:9px; border-bottom:1px solid var(--hairline); }
 .y { font-size:22px; font-weight:650; letter-spacing:-.02em; color:var(--ink); font-variant-numeric:tabular-nums; }
 .y small { display:block; font-size:10.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
 .pair { display:flex; flex-direction:column; gap:6px; }
@@ -72,11 +80,11 @@ This talk: **foundation models on physics data**; agents can call them as tools,
 .pair b { font-size:16px; font-weight:700; font-variant-numeric:tabular-nums; }
 .a b { color:var(--blue); } .f b { color:var(--gold); }
 @keyframes grow { from { transform:scaleX(0); } }
-.note { font-size:11px; line-height:1.35; color:var(--muted); }
+.note { margin:0; font-size:11px; line-height:1.35; color:var(--muted); }
 </style>
 
 <!--
-Before the details, the size of the field. The HEP ML Living Review has one section for foundation models, LLMs and agents: 79 entries up to June this year. They fall into two families.
+Before the details, the size of the field. The source is the HEP ML Living Review, the community's curated list; its section for foundation models, LLMs and agents has 79 entries, and the review froze its coverage at 1 June this year, so anything later is not in these counts; I add later papers from arXiv on the next slide. They fall into two families.
 
 Blue: language models and agents. They read and write text and code. Xiwu from IHEP is a language model for HEP; Dr.Sai is an agent that runs real analyses at BESIII; there are agents that perform a full experimental analysis autonomously, and benchmarks to test them. This family exploded: two papers in 2024, eleven in 2025, twenty-four in the first five months of 2026.
 
