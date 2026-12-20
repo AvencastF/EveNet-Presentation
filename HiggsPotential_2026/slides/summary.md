@@ -33,10 +33,8 @@ cols: 1fr 1fr
   - inside a real analysis workflow; results not yet public
 - **Open model and code**
   - <a href="https://arxiv.org/abs/2601.17126">arXiv:2601.17126</a>, <a href="https://github.com/orgs/EveNet-HEP/repositories">github.com/EveNet-HEP</a>, <a href="https://evenet-hep.github.io/EveNet-Full/">documentation</a>
-- **Next: how particles interact with matter**
-  - the detector chain, e.g. Geant4; simulate forward, reconstruct back
-- **HEP as a model for scientific foundation models**
-  - data, simulation and exact labels that other fields lack
+- **Next: how particles interact with matter**, for any detector, both ways
+- **HEP as an example** for scientific foundation models
 - **Future colliders**: <LaTeX formula="e^+e^-" /> Higgs factories, a natural transfer target
 - **Agents meet foundation models**
   - an agent plans the analysis, a physics foundation model does the inference

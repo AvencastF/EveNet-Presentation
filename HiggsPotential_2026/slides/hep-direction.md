@@ -24,7 +24,7 @@ clicks: 2
 
 <SimChain />
 
-<p class="scn"><b>any detector geometry</b>, anchored to <b>measured data</b>, run <b>both ways</b></p>
+<p class="scn">Event-level models use the two ends; next, the step between, <b>for any detector, both ways</b></p>
 
 ::message::
 
@@ -40,13 +40,11 @@ HEP has the data a scientific foundation model needs; next, learn **how particle
 </style>
 
 <!--
-One more slide before the summary: why this direction matters beyond our field.
+Why this direction matters beyond our field. Language went from one model per task to one language model; protein structure went from many methods to one learned model, AlphaFold, built on decades of curated structures. [click] Can physics data have the same moment?
 
-Language went from one model per task to one language model; protein structure went from many methods to AlphaFold, a Nobel Prize in 2024. [click] The question is whether physics data has the same moment: one pretrained model for collider, neutrino, dark-matter and cosmology data.
+HEP is a natural place for it: large calibrated datasets, physics-based simulation tuned and validated on data, exact truth labels in every simulated event, and a simulation-to-data difference that we measure.
 
-HEP is a natural place for it. What robotics and industry AI lack is what we have: large datasets, recorded and calibrated; simulation from first principles, validated for decades; exact truth labels in every simulated event; and a gap between simulation and reality that we measure and carry as a systematic.
+On the right, the chain of every collider experiment. Simulation keeps the truth at every step. Event-level models such as EveNet use only the two ends: they take the analysis objects as input and infer generator-level quantities, like the neutrinos. The detector enters only through fast simulation, absorbed by fine-tuning.
 
-The step I think changes the game is to learn how particles interact with matter, for any detector geometry. Geant4 is a good example of that knowledge, and not a free-floating model: its physics rests on measured cross sections and is validated with test-beam data. A foundation model that learns this, from Geant4 and beyond it, would carry a physics core, and could run in both directions: forward, as a fast and accurate simulation; inverse, as reconstruction that knows the detector. On the chain: generators give the hard scattering, shower and hadronization, ending in the stable particles, the truth record. Then the particles cross the detector material, which is Geant4, and become detector signals with digitization and pile-up. Reconstruction goes back up: tracks and clusters, then jets, leptons and missing energy. EveNet today spans the two ends, analysis objects and truth: it generated the background in the CMS test, and it inferred the neutrinos in the top-quark test. The gold rows in the middle, particles in matter and detector signals, are the next step.
-
-So the message: HEP has the data a scientific foundation model needs, and learning how particles interact with matter would give it a physics core.
+The step in between, how particles interact with matter, is where I think the next gain is. Detector-level models already exist, one detector and one direction at a time. The direction is one model, for any detector geometry, that runs both ways: simulate, and reconstruct. Geant4 is one example of that knowledge, built on measured cross sections and validated with test-beam data.
 -->

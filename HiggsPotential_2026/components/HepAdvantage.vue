@@ -3,7 +3,7 @@
 // Contrast: what industry world models lack, and what high-energy physics has.
 const rows = [
   ['Real data', 'scarce, slow and costly to record', 'large datasets, recorded and calibrated'],
-  ['Simulation', 'approximate', 'first principles, validated for decades'],
+  ['Simulation', 'approximate', 'physics-based, tuned and validated on data for decades'],
   ['Truth labels', 'expensive, often by hand', 'exact, in every simulated event'],
   ['Sim vs reality', 'the sim-to-real gap, hard to measure', 'measured, carried as a systematic'],
 ]
