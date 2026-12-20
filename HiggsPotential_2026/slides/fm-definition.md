@@ -24,15 +24,14 @@ clicks: 2
 
 ## What it has to show, in HEP
 
-- **Broad pretraining data**
-  - many processes and final states, not one benchmark sample
-- **Pretrained once**: with labels, or without? <span class="q">open</span>
-  - industry self-supervises because labelled data is scarce; in HEP, simulation gives truth labels for free
-  - which pretraining is better is not settled; <span class="evenet-wordmark">EveNet</span>: self-supervised **plus** supervised works best
-- **Adapts to many tasks with little data**
-  - classification, reconstruction, generation, anomaly detection
-- **Transfers beyond its pretraining**
-  - new signals, new detectors, and above all **real data**
+<div class="rows num">
+
+- **Broad pretraining data** many processes and final states, not one benchmark sample
+- **Pretrained once: with labels, or without? <span class="q">open</span>** industry self-supervises because labels are scarce; in HEP, simulation gives them for free. <span class="evenet-wordmark">EveNet</span>: self-supervised plus supervised works best
+- **Adapts to many tasks with little data** classification, reconstruction, generation, anomaly detection
+- **Transfers beyond its pretraining** new signals, new detectors, and above all real data
+
+</div>
 
 <p class="src">Scientific criteria after <a href="https://arxiv.org/abs/2505.22904">arXiv:2505.22904</a></p>
 
