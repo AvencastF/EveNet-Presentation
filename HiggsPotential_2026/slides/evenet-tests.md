@@ -8,7 +8,7 @@ clicks: 1
 
 ::subtitle::
 
-Public datasets and published methods: we change <strong>only the model</strong>.
+Public datasets, published methods and baselines
 
 ::stage::
 
@@ -20,13 +20,9 @@ Public datasets and published methods: we change <strong>only the model</strong>
 </style>
 
 <!--
-Four tests of exactly the sentence from Part I: pretrain once, fine-tune per analysis, and see whether it transfers.
+Four tests of exactly the sentence from Part I. Each time a public dataset, a published method or baseline, and only the model changes. SIC on the cards is the significance improvement: signal efficiency over the square root of background efficiency.
 
-We did not design our own benchmarks. Each time we took a public dataset and a published method, kept the procedure, and replaced only the model. That isolates what the model contributes.
+One: 121 mass hypotheses on full CMS simulation. Two: real CMS data. Three: an exotic Higgs decay unseen in pretraining. Four: neutrinos in ttbar. One and three answer learn once and reuse; four, infer what we cannot see; two, transfer to real data.
 
-One: a resonance search at 121 mass hypotheses, few signal events each, on full CMS simulation with pile-up, not our fast simulation. Two: real CMS collision data, while the model saw only simulation. Three: an exotic Higgs decay that appears nowhere in pretraining, against a network specialised for this topology. Four: spin correlations in dileptonic ttbar, with two invisible neutrinos.
-
-Tests one and three answer the first question, learn once and reuse; test four the second, infer what we cannot see; test two answers the transfer criterion from Part I, real data.
-
-[click] The results, which I now take in turn.
+[click] The results, in turn.
 -->

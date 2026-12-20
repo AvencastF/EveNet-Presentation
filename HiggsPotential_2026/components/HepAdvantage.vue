@@ -11,7 +11,7 @@ const rows = [
 
 <template>
   <div class="vs">
-    <p class="hd"><span></span><span>Industry AI</span><span class="hep">High-energy physics</span></p>
+    <p class="hd"><span></span><span>World models</span><span class="hep">High-energy physics</span></p>
     <p v-for="(r, i) in rows" :key="r[0]" class="r" :style="{ animationDelay: (0.25 + i * 0.25) + 's' }"><b>{{ r[0] }}</b><span class="w">{{ r[1] }}</span><span class="hep">{{ r[2] }}</span></p>
   </div>
 </template>

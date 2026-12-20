@@ -6,7 +6,7 @@ cols: 1fr 1fr
 clicks: 2
 ---
 
-# Not just a transformer: what makes a HEP foundation model
+# What makes a HEP foundation model?
 
 ::top::
 

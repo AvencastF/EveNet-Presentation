@@ -13,10 +13,10 @@ cols: 1fr 1fr
 
 - <LaTeX formula="m_a=30\,\mathrm{GeV}" />; reference **SPANet**, built and trained for this topology, <a href="https://doi.org/10.1038/s42005-024-01627-4">Commun. Phys. 7 (2024) 139</a>
 
-<HBars :max="4.6" note="search sensitivity (max SIC), higher is better" :rows="[['SPANet, task-specific', 1.4, '1.4', 'ref'], ['Same network, from scratch', 1.6, '1.6', 'scratch'], ['<span class=&quot;evenet-wordmark&quot;>EveNet</span>, pretrained', 4.1, '4.1', 'fm']]" />
+<HBars :max="4.6" note="search sensitivity (max SIC), higher is better" :rows="[['SPANet, task-specific', 1.4, '1.4', 'ref'], ['Same network, no pretraining', 1.6, '1.6', 'scratch'], ['<span class=&quot;evenet-wordmark&quot;>EveNet</span>, pretrained', 4.1, '4.1', 'fm']]" />
 
 <table class="abl">
-<thead><tr><th>Peak SIC, 300k events</th><th>Scratch</th><th>Pretrained</th></tr></thead>
+<thead><tr><th>Peak SIC, 300k events</th><th>No pretraining</th><th>Pretrained</th></tr></thead>
 <tbody>
 <tr><td>classification only</td><td>1.62</td><td>4.06</td></tr>
 <tr><td>+ assignment head</td><td>2.30 <small>+42%</small></td><td>4.14 <small>+2%</small></td></tr>
@@ -35,7 +35,7 @@ cols: 1fr 1fr
 
 ::message::
 
-**2.9×** a specialised network on an unseen signal; on <LaTeX formula="\Delta" />, **3.9% with 1.5% of the training events** against 5.6% from scratch
+**$2.9\times$** a specialised network on an unseen signal; on <LaTeX formula="\Delta" />, **3.9% with 15k training events** against 5.6% without pretraining
 
 <style>
 :global(.hqe .body) { padding-top:12px !important; }
@@ -52,11 +52,9 @@ cols: 1fr 1fr
 <!--
 Back to simulation for the two Higgs-physics questions.
 
-Left: a Higgs decay the model never saw, H to aa to four b, with a 30 GeV pseudoscalar. The reference is SPANet, a transformer designed and trained for exactly this topology: 1.4. The same network as ours from scratch: 1.6. Pretrained EveNet: 4.1, almost three times the specialised model.
+Left: a Higgs decay the model never saw, H to aa to four b, with a 30 GeV pseudoscalar. SPANet, a transformer built for exactly this topology: 1.4. The same network without pretraining: 1.6. Pretrained EveNet: 4.1, almost three times the specialised model. The table: auxiliary heads help a lot without pretraining, little after it.
 
-The table, in one sentence: from scratch, auxiliary tasks add 40 to 60 percent; after pretraining, 2 to 10. The representation already has the event structure.
+Right: dileptonic top pairs, two neutrinos escape. We pair b jets with leptons, sample both neutrinos, rebuild the tops and measure Delta; greater than zero means entangled.
 
-Right: dileptonic top pairs, two neutrinos escape. The assignment head pairs b jets with leptons, the generative head samples both neutrinos, we rebuild the tops and measure Delta; greater than zero means entangled. Data and evaluation are those of the published benchmark.
-
-Most of the step from 5.3 to 3.4 percent is the method: sampling the neutrinos. What pretraining adds is data efficiency: with 1.5 percent of the training events, 3.9 against 5.6 from scratch. And only the supervised stage gives that; the grey curve, self-supervision alone, does not.
+From 5.3 percent published to 3.4 for our method without pretraining: that step is the method, sampling the neutrinos. What pretraining adds is data efficiency: with 15 thousand training events, 3.9 against 5.6. Only the supervised stage gives that; self-supervision alone, the grey curve, does not.
 -->

@@ -49,7 +49,7 @@ const max = 26
 ## Foundation models: learn the physics data itself
 
 - **Detector level**: <a href="https://arxiv.org/abs/2512.01324">Panda</a>, <a href="https://arxiv.org/abs/2508.14087">FM4NPP</a>
-- **Jet level**: <a href="https://arxiv.org/abs/2403.05618">OmniJet-α</a>, <a href="https://arxiv.org/abs/2404.16091">OmniLearn</a>, <a href="https://arxiv.org/abs/2510.24066">OmniLearned</a>
+- **Jet level**: <a href="https://arxiv.org/abs/2403.05618">OmniJet-<LaTeX formula="\alpha" /></a>, <a href="https://arxiv.org/abs/2404.16091">OmniLearn</a>, <a href="https://arxiv.org/abs/2510.24066">OmniLearned</a>
 - **Event level**: <a href="https://arxiv.org/abs/2601.17126"><span class="evenet-wordmark">EveNet</span></a>, <a href="https://arxiv.org/abs/2412.07867">Bumblebee</a>
 - **Beyond colliders**: <a href="https://arxiv.org/abs/2512.24422">OmniCosmos</a>, <a href="https://arxiv.org/abs/2601.10791">OmniMol</a>
 

@@ -48,7 +48,7 @@ const steps = [
 .st.det small { color:var(--champagne); opacity:.8; }
 .tag { grid-column:3; align-self:center; padding-left:12px; font-size:11px; font-weight:600; color:var(--muted); white-space:nowrap; }
 .tag .evenet-wordmark { font-size:12.5px; font-weight:700; }
-.both { grid-column:3; grid-row:4 / 6; position:relative; display:flex; flex-direction:column; justify-content:center; gap:5px; padding-left:20px; font-size:10.5px; font-weight:650; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); }
+.both { grid-column:3; grid-row:4 / 6; position:relative; display:flex; flex-direction:column; justify-content:center; gap:5px; padding-left:13px; font-size:10px; font-weight:650; letter-spacing:.03em; text-transform:uppercase; color:var(--gold); }
 .both::before { content:''; position:absolute; left:5px; top:5px; bottom:5px; width:7px; border:1.5px solid var(--gold); border-left:0; }
 .both .dn::after { content:' \25BE'; }
 .both .up::before { content:'\25B4\00a0'; }

@@ -14,7 +14,7 @@ const tests = [
     rows: [['SPANet', 1.4, '1.4'], ['No pretraining', 1.6, '1.6'], ['EveNet-Full', 4.1, '4.1']], max: 4.4, gain: '2.9×', vs: 'SPANet', refs: [['Commun. Phys. 7 (2024) 139', 'https://doi.org/10.1038/s42005-024-01627-4'], ['SIC: JHEP 04 (2011) 069', 'https://doi.org/10.1007/JHEP04(2011)069']] },
   { tag: 'Q2', data: 'fast simulation', title: 'Quantum entanglement', f: 't\\bar t\\to b\\ell\\nu\\,b\\ell\\nu',
     asks: 'Precision when two neutrinos are invisible', how: 'Match the jets, sample the neutrinos, measure the spins', heads: [['asg', 'Assignment'], ['sup', 'Supervised generation']], metric: 'Uncertainty on Δ', better: '↓ better',
-    rows: [['Published', 5.26, '5.26%'], ['No pretraining', 3.44, '3.44%'], ['EveNet-Full', 3.33, '3.33%']], max: 5.7, gain: '−37%', vs: 'published method', refs: [['Eur. Phys. J. C 82 (2022) 285', 'https://doi.org/10.1140/epjc/s10052-022-10245-9']] },
+    rows: [['Published', 5.26, '5.26%'], ['No pretraining', 3.44, '3.44%'], ['EveNet-Full', 3.33, '3.33%']], max: 5.7, gain: '−37%', vs: 'published; method + pretraining', refs: [['Eur. Phys. J. C 82 (2022) 285', 'https://doi.org/10.1140/epjc/s10052-022-10245-9']] },
 ]
 </script>
 
@@ -30,7 +30,7 @@ const tests = [
         <dt>Heads</dt><dd class="heads"><i v-for="[c, n] in t.heads" :key="n" :style="{ '--c': `var(--task-${c})` }">{{ n }}</i></dd>
       </dl>
       <div class="result">
-        <div class="metric"><b>{{ t.metric }}</b><span>{{ t.better }}</span></div>
+        <div class="metric"><b><SigmaText :text="t.metric" /></b><span>{{ t.better }}</span></div>
         <div v-for="([n, v, s], j) in t.rows" :key="n" class="row" :class="{ full: j === 2 || t.gains, wide: t.gains }" :style="{ '--w': v / t.max * 100 + '%', '--j': j }">
           <span class="name"><EveText :text="n" /></span><span class="track"><i></i></span><span class="val"><SigmaText :text="s" /></span>
         </div>

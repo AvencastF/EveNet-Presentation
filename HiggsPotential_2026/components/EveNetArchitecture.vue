@@ -153,8 +153,9 @@ onBeforeUnmount(() => { transition?.cancel(); loop?.cancel(); media?.removeEvent
           <path :d="path" :stroke="colors[i]" fill="none" pathLength="100" stroke-dasharray="100" :stroke-dashoffset="100*(1-reveal(i<3?2:3,i%3*.16))" stroke-width="2" />
           <path :d="path" stroke="var(--model-spark)" fill="none" pathLength="100" stroke-dasharray="4 96" :stroke-dashoffset="-100*(ambient.cycle+i*.17)" stroke-width="4" :style="{opacity:.75*reveal(i<3?2:3)}" />
           <circle cx="698" :cy="headY[i]" :r="7+2*kick(i*4)" :fill="colors[i]" />
+          <text v-if="i===3" x="719" :y="headY[3]-26" class="small">generation</text>
           <text x="719" :y="headY[i]+5" :fill="colors[i]" class="head-name">{{ names[i] }}</text>
-          <text v-if="i>=3" x="719" :y="headY[i]+24" class="small">generation</text>
+          
         </g>
         <g :style="{opacity:reveal(3)}">
           <path d="M316 324 H420 V270 H648 V324 H561 V331 M561 270 V293" fill="none" :stroke="colors[2]" stroke-dasharray="3 5" stroke-width="1.2" />

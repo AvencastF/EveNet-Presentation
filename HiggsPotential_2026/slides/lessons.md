@@ -20,9 +20,9 @@ cols: 1fr 1.04fr
 <div class="rows num">
 
 - **Fine-tune when signal MC is scarce** largest gains in small channels and mass scans
-- **The architecture alone does not win** the same transformer from scratch loses to boosted trees
+- **The architecture alone does not win** the same transformer without pretraining loses to boosted trees
 - **Use simulation truth in pretraining** for neutrinos, physics supervision beats self-supervision; unlike language, we have exact labels
-- **Less hand-engineering per analysis** auxiliary heads matter less; 3× faster convergence
+- **Less hand-engineering per analysis** auxiliary heads matter less; $3\times$ faster convergence
 - **Transfer is real, but validate it** fast to full simulation, simulation to data: calibrate and test systematics
 
 </div>
@@ -39,11 +39,11 @@ cols: 1fr 1.04fr
 </style>
 
 <!--
-Back to the four criteria from the beginning. Broad data, pretrained once, adapted with little data, transferred beyond its pretraining: four ticks; the numbers are the ones you just saw. What is not shown yet is a full analysis with systematics; that is the ATLAS work in progress.
+Back to the four criteria: four ticks, and the numbers are the ones you just saw. Not shown yet: a full analysis with systematics; that is the ATLAS work in progress.
 
 And the two questions: learn once and reuse, yes, largest where signal is scarce; infer what we cannot see, yes, with the supervised stage.
 
-Five lessons for ML in our analyses. Fine-tune rather than train from scratch when signal simulation is scarce. The architecture alone does not win. Use simulation truth in pretraining: language models must self-supervise; we have exact labels. Less hand-engineering per analysis. And transfer is real, but it does not replace validation.
+Of the five lessons, two. Fine-tune rather than train from scratch when signal simulation is scarce. And use simulation truth: language models must self-supervise; we have exact labels.
 
 So: pretrain once on simulation, fine-tune per analysis.
 -->

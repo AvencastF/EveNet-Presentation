@@ -20,7 +20,7 @@ const stages = [
     text: 'Hide parts of each event and recover them: no labels needed.' },
   { k: 'full', name: 'Stage 2: add physics supervision', model: 'EveNet-Full', heads: [['cls', 'Classification'], ['ssl', 'Self-supervised generation'], ['sup', 'Supervised generation']],
     text: 'Name the process, and generate the particles that were not detected.' },
-  { k: 'cls', name: 'The control: no pretraining', model: 'Scratch', heads: [],
+  { k: 'cls', name: 'The control: no pretraining', model: 'No pretraining', heads: [],
     text: 'The same network, trained on each task alone. Every result that follows is compared with it.' },
 ]
 </script>

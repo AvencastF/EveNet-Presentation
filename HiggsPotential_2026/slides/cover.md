@@ -41,5 +41,5 @@ transition: fade
 </style>
 
 <!--
-Thank you for the invitation. In twenty minutes: first, what a foundation model is and where the HEP community stands, mainly at the LHC; then one example in detail, EveNet, an event-level foundation model that we pretrained on 500 million simulated collisions.
+Thank you for the invitation. First, what a foundation model is and where the field stands; then one example in detail, EveNet.
 -->

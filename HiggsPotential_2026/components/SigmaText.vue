@@ -1,10 +1,11 @@
 <script setup>
-// Plain label text in which every σ is typeset with LaTeX (deck rule: math symbols in LaTeX).
+// Plain label text in which σ, × and Δ are typeset with LaTeX (deck rule: math symbols in LaTeX).
 import { computed } from 'vue'
 const props = defineProps({ text: { type: [String, Number], default: '' } })
-const parts = computed(() => String(props.text).split('σ'))
+const TEX = { 'σ': '\\sigma', '×': '\\times', 'Δ': '\\Delta' }
+const parts = computed(() => String(props.text).split(/([σ×Δ])/))
 </script>
 
 <template>
-  <template v-for="(p, i) in parts" :key="i">{{ p }}<LaTeX v-if="i < parts.length - 1" formula="\sigma" /></template>
+  <template v-for="(p, i) in parts" :key="i"><LaTeX v-if="TEX[p]" :formula="TEX[p]" /><template v-else>{{ p }}</template></template>
 </template>

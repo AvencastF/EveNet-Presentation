@@ -13,14 +13,14 @@ clicks: 2
 
 ::message::
 
-<span :style="{ opacity: $clicks >= 2 ? 1 : .18, transition: 'opacity .5s' }">First how it works, then <strong>four downstream tests</strong>, each against a published result</span>
+<span :style="{ opacity: $clicks >= 2 ? 1 : .18, transition: 'opacity .5s' }">First how it works, then <strong>four downstream tests</strong>, against published methods and baselines</span>
 
 <style>
 :global(.why .wide) { flex:1; margin-top:6px !important; padding-top:4px !important; border-top:0 !important; display:block !important; }
 </style>
 
 <!--
-So the event level is where a model can be used today. Now why we wanted one: two limits we kept meeting in Higgs analyses.
+Why we wanted one: two limits we kept meeting in Higgs analyses.
 
 From the Higgs pair search: every channel and every mass hypothesis trains its own classifier, some with very few simulated signal events. Repeated work, and a cap on the sensitivity.
 

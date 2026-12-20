@@ -19,6 +19,7 @@ part: 2
 <p class="k full"><i></i><b>Pretrained <span class="evenet-wordmark">EveNet</span></b></p>
 <p class="k scratch"><i></i>Same network, no pretraining</p>
 <p class="k tools"><i></i><i></i><span>XGBoost on engineered features, and TabPFN, a tabular foundation model</span></p>
+<p class="k vars"><i></i><i></i><span><span class="evenet-wordmark">EveNet</span> variants: classification-only, self-supervised only</span></p>
 <p class="note">One classifier per mass point, as in a standard search.</p>
 </div>
 </div>
@@ -26,7 +27,7 @@ part: 2
 <div class="stats">
 <div><b>+50%</b><span>average SIC over the <em>same network without pretraining</em></span></div>
 <div><b>+20%</b><span>over XGBoost, <em>+10%</em> over TabPFN; without pretraining the network <em>loses</em> to both</span></div>
-<div><b>3×</b><span>fewer training steps to reach its best</span></div>
+<div><b><LaTeX formula="3\times" /></b><span>fewer training steps to reach its best</span></div>
 </div>
 
 ::message::
@@ -42,11 +43,13 @@ Pretraining pays where **simulated signal is scarce**, and survives a change fro
 .gridfig .k.full i { background:#0072b2; height:5px; box-shadow:0 0 0 1px rgba(255,255,255,.35); }
 .gridfig .k.scratch i { background:#e69f00; }
 .gridfig .k.tools i { background:#009e73; } .gridfig .k.tools i + i { background:#cc79a7; margin-left:-4px; }
+.gridfig .k.vars i { background:#56b4e9; } .gridfig .k.vars i + i { background:#d55e00; margin-left:-4px; }
 .gridfig .key .note { display:block; margin-top:13px; padding-top:10px; border-top:1px solid var(--model-line); font-size:13px; color:var(--model-muted); }
 .stats { display:grid; grid-template-columns:1fr 1.35fr .9fr; gap:26px; margin-top:10px; }
 .stats div { display:flex; align-items:center; gap:12px; }
 .stats b { font-size:36px; line-height:1; font-weight:700; letter-spacing:-.04em; color:var(--gold); white-space:nowrap; }
-.stats span { font-size:14px; line-height:1.28; color:var(--model-fg); }
+:global(.stats b .katex) { font-size:1em !important; color:var(--gold); font-weight:700; }
+.stats div > span { font-size:14px; line-height:1.28; color:var(--model-fg); }
 .stats em { font-style:normal !important; color:var(--champagne) !important; font-weight:650; }
 </style>
 

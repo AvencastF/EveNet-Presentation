@@ -58,7 +58,7 @@ const plugs = [
           <span class="arrow">→ result</span>
         </div>
         <div v-if="p.key === 'event'" class="today" :class="{ on: step >= 3 }">
-          <b>Usable in an ATLAS or CMS analysis today</b>
+          <b>Can be fine-tuned and tested in an ATLAS or CMS analysis today</b>
           <span>the inputs already carry the experiment's calibrations and systematic variations</span>
         </div>
       </article>

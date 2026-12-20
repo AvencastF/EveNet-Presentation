@@ -14,7 +14,7 @@ cols: 1fr 1fr
 <div class="rows">
 
 - **Two families, growing fast** LLMs and agents; foundation models on physics data
-- **Jet level is the most mature** event level is where analyses live, and the least tested
+- **Jet level is the most mature** event level is where analyses live, and the newest
 - **The bar is transfer** across tasks, processes, detectors, and to real data
 
 </div>
@@ -24,7 +24,7 @@ cols: 1fr 1fr
 <div class="rows">
 
 - **Pretrain once, fine-tune per analysis** 500 million simulated events, five task heads
-- **Transfers to new signals, full simulation and real data** four tests, each against a published result
+- **Transfers to new signals, full simulation and real data** four tests against published methods and baselines
 
 </div>
 
@@ -57,11 +57,9 @@ For the Higgs programme, foundation models offer **more sensitivity from the sam
 </style>
 
 <!--
-To summarise. Foundation models in HEP come in two families, language models and agents, and models that learn the physics data; jet level is the most mature, the event level the newest. The bar is transfer.
+To summarise: two families of foundation models; jet level the most mature, event level the newest; the bar is transfer. EveNet: pretrain once, fine-tune per analysis; it transfers to new signals, full simulation and real data.
 
-EveNet: pretrain once, fine-tune per analysis; it transfers to new signals, to full simulation and to real data, in four tests against published results. The model and code are open.
-
-Next steps. First, a result in a real analysis: we are finishing an ATLAS Higgs-pair analysis with EveNet, with full systematics. Second, the step from the previous slide: learn how particles interact with matter, for any detector, in both directions. Third, Higgs factories: e+e- collisions at CEPC and FCC-ee are a natural transfer target. Fourth, agents that call physics foundation models. And HEP can be the example for scientific foundation models.
+Next: a first result in the ATLAS Higgs-pair analysis, with systematics; the step I just described; Higgs factories at CEPC and FCC-ee; and agents that call physics models.
 
 For the Higgs programme: more sensitivity from the same simulation, and better access to what we cannot see, as in ttbar today, H to WW next. Thank you.
 -->

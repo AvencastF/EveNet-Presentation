@@ -3,7 +3,7 @@
 const X = [70, 205, 340], sizes = ['1.5%', '15%', '150%']
 const y = v => 30 + (6.6 - v) / (6.6 - 3) * 190
 const series = [
-  { k: 'scratch', n: 'from scratch', v: [5.58, 3.95, 3.44] },
+  { k: 'scratch', n: 'no pretraining', v: [5.58, 3.95, 3.44] },
   { k: 'ssl', n: 'SSL only', v: [6.20, 3.94, 3.55] },
   { k: 'full', n: 'pretrained', v: [3.88, 3.37, 3.33] },
 ]
@@ -23,7 +23,7 @@ const d = s => s.v.map((v, i) => `${i ? 'L' : 'M'}${X[i]} ${y(v).toFixed(1)}`).j
     <text class="num" :x="X[0] - 8" :y="y(3.88) + 17" text-anchor="middle">3.88%</text>
     <text v-for="(t, i) in sizes" :key="t" :x="X[i]" y="243" text-anchor="middle" class="tick">{{ t }}</text>
     <text x="205" y="264" text-anchor="middle" class="axis">training events, relative to 1 million</text>
-    <text transform="translate(11 125) rotate(-90)" text-anchor="middle" class="axis">relative uncertainty on Δ</text>
+    <text transform="translate(11 125) rotate(-90)" text-anchor="middle" class="axis">relative uncertainty on the observable</text>
   </svg>
 </template>
 

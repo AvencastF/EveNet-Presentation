@@ -18,7 +18,7 @@ Ten Standard Model processes, generic fast detector simulation
 </style>
 
 <!--
-Pretraining is done once: 500 million simulated collisions from ten Standard Model processes, QCD multijets, ttbar, ttW and ttZ, W and Z plus jets, dibosons and H to WW, roughly balanced, with a generic fast detector simulation. Not ATLAS, not CMS.
+Pretraining is done once: 500 million simulated collisions from ten Standard Model processes, QCD multijets, ttbar, ttW and ttZ, W and Z plus jets, dibosons and H to WW, roughly balanced apart from QCD, with a generic fast detector simulation. Not ATLAS, not CMS.
 
 Two stages. The first is self-supervised: hide parts of each event and recover them. That is EveNet-SSL. The second adds physics supervision from simulation truth: name the process, and generate the invisible particles. That is EveNet-Full.
 

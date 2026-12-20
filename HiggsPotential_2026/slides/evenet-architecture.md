@@ -22,5 +22,5 @@ The model as a box: a particle cloud goes in, five kinds of answers come out.
 
 [click] Inside, shared transformer stages put each object in the context of the whole event. Three heads read that representation: classification, assignment and segmentation. Two more are generative: diffusion decoders.
 
-The point is the sharing. All five tasks read the same representation, so what is learned for one helps the others.
+The point is the sharing. All five tasks share the same backbone, so what is learned for one helps the others.
 -->

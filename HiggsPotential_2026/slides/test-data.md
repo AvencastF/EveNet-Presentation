@@ -40,7 +40,7 @@ Rediscovering <LaTeX formula="\Upsilon\to\mu^+\mu^-" /> in CMS Open Data: same d
 Pretrained only on simulation, it **works on real data**: <LaTeX formula="7.6\,\sigma" /> against <LaTeX formula="6.4\,\sigma" /> published, and <LaTeX formula="1.5\,\sigma" /> without pretraining
 
 <style>
-.datapage { display:grid; grid-template-columns:1fr 330px; gap:30px; align-items:start; height:100%; }
+.datapage { display:grid; grid-template-columns:1fr 350px; gap:30px; align-items:start; height:100%; }
 .datapage > :first-child { transform:scale(.95); transform-origin:top left; }
 .datapage .side { position:relative; height:100%; }
 .datapage .facts, .datapage .result { position:absolute; inset:0; transition:opacity .5s; }
@@ -51,7 +51,7 @@ Pretrained only on simulation, it **works on real data**: <LaTeX formula="7.6\,\
 .datapage .badge { display:inline-block; margin:0 0 14px; padding:3px 12px; border-radius:5px; background:var(--task-ssl); color:var(--paper); font-size:13px; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
 .datapage .facts li { font-size:15.5px !important; margin-bottom:10px !important; }
 .datapage .facts ul ul li { font-size:13.5px !important; margin-bottom:2px !important; }
-.datapage .result figure img { width:auto; height:178px; margin:0 auto; }
+.datapage .result figure img { width:auto; height:185px; margin:0 auto; }
 .datapage .result .sh { margin:8px 0 2px; font-size:11px; font-weight:650; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
 .datapage .result figcaption { margin-top:3px; font-size:11px; }
 </style>
