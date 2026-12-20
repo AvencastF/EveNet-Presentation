@@ -33,10 +33,11 @@ cols: 1fr 1fr
   - inside a real analysis workflow; results not yet public
 - **Open model and code**
   - <a href="https://arxiv.org/abs/2601.17126">arXiv:2601.17126</a>, <a href="https://github.com/orgs/EveNet-HEP/repositories">github.com/EveNet-HEP</a>, <a href="https://evenet-hep.github.io/EveNet-Full/">documentation</a>
-- **Next: broader pretraining**
-  - more processes and detectors, real data, scaling studies
-- **Future colliders**
-  - <LaTeX formula="e^+e^-" /> Higgs factories: a natural transfer target
+- **Next: how particles interact with matter**
+  - the detector chain, e.g. Geant4; simulate forward, reconstruct back
+- **HEP as a model for scientific foundation models**
+  - data, simulation and exact labels that other fields lack
+- **Future colliders**: <LaTeX formula="e^+e^-" /> Higgs factories, a natural transfer target
 - **Agents meet foundation models**
   - an agent plans the analysis, a physics foundation model does the inference
 
@@ -54,7 +55,7 @@ To summarise. Foundation models in HEP come in two families: language models and
 
 EveNet is one event-level foundation model: pretrained once on 500 million events, tested on four downstream tasks against published results, including a Higgs decay it never saw, a 121-point mass scan, real CMS data, and top-quark entanglement.
 
-Outlook: EveNet is already in use in an ongoing ATLAS Higgs-pair analysis; the model and code are open. Next is broader pretraining, more processes, detectors and real data; and future e+e- Higgs factories are a natural target for transfer. And agents and foundation models will meet: the agent plans the analysis, the physics model does the inference.
+Outlook: EveNet is already in use in an ongoing ATLAS Higgs-pair analysis; the model and code are open. Next is to learn how particles interact with matter, the detector chain that Geant4 encodes, so one model can simulate forward and reconstruct backward. HEP, with its data, simulation and exact labels, can be the example for scientific foundation models. Future e+e- Higgs factories are a natural target for transfer. And agents and foundation models will meet: the agent plans the analysis, the physics model does the inference.
 
 For this community: more sensitivity from the same simulation, and better access to what we cannot see, like neutrinos in H to WW. Thank you.
 -->
