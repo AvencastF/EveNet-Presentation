@@ -3,11 +3,11 @@ layout: model
 part: 2
 ---
 
-# Pretraining: once, on 500 million collisions
+# <span class="evenet-wordmark">EveNet</span> pretraining: 500 million collisions
 
 ::subtitle::
 
-Ten Standard Model processes with a generic fast detector simulation, not ATLAS or CMS
+Ten Standard Model processes, generic fast detector simulation
 
 ::stage::
 

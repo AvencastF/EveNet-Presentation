@@ -5,11 +5,11 @@ part: 1
 clicks: 3
 ---
 
-# Why the event level: it plugs in where analyses already work
+# Where the models sit in an LHC analysis
 
 ::subtitle::
 
-Each level of foundation model reads the experiment's data at a different point; paper counts from the tree on the previous slide
+The data chain of an LHC experiment, paper counts from the tree on the previous slide
 
 ::stage::
 

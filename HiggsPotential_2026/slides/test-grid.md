@@ -3,11 +3,11 @@ layout: model
 part: 2
 ---
 
-# Test 1: 121 searches, few signal events each
+# Test 1: mass grid search
 
 ::subtitle::
 
-<LaTeX formula="X\to YH\to b\bar b\,WW^*" /> over a grid of <LaTeX formula="(m_X, m_Y)" />, CMS full detector simulation with pile-up: a new signal and a new detector
+<LaTeX formula="X\to YH\to b\bar b\,WW^*" /> over a grid of <LaTeX formula="(m_X, m_Y)" />, CMS full detector simulation with pile-up
 
 ::stage::
 

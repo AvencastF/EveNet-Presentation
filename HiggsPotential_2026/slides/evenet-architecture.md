@@ -11,7 +11,7 @@ transition: fade
 
 ::subtitle::
 
-One shared event representation, five task heads
+One shared representation, five task heads
 
 ::stage::
 

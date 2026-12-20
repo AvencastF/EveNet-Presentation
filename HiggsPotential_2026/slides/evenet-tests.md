@@ -4,11 +4,11 @@ part: 2
 clicks: 1
 ---
 
-# Four downstream tests of one pretrained <span class="evenet-wordmark">EveNet</span>
+# Four tests of one pretrained <span class="evenet-wordmark">EveNet</span>
 
 ::subtitle::
 
-Public datasets and published methods: we change <strong>only the model</strong>. Q1: learn once, reuse. Q2: infer the invisible.
+Public datasets and published methods: we change <strong>only the model</strong>.
 
 ::stage::
 

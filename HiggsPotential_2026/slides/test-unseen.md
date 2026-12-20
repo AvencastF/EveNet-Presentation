@@ -5,13 +5,13 @@ part: 2
 cols: 1fr 1.05fr
 ---
 
-# Test 2: a Higgs decay it never saw, against a specialised model
+# Test 2: exotic Higgs decay <LaTeX formula="H\to aa\to 4b" />
 
 ::left::
 
 ## The question
 
-- exotic Higgs decay <LaTeX formula="H\to aa\to 4b" />, <LaTeX formula="m_a=30\,\mathrm{GeV}" />: absent from pretraining
+- signal with <LaTeX formula="m_a=30\,\mathrm{GeV}" />, absent from pretraining
 - reference: **SPANet**, a transformer built and trained for this topology <a href="https://doi.org/10.1038/s42005-024-01627-4">Commun. Phys. 7 (2024) 139</a>
 
 <HBars :max="4.6" note="search sensitivity (max SIC), higher is better" :rows="[['SPANet, task-specific', 1.4, '1.4', 'ref'], ['Same network, from scratch', 1.6, '1.6', 'scratch'], ['<span class=&quot;evenet-wordmark&quot;>EveNet</span>, pretrained', 4.1, '4.1', 'fm']]" />

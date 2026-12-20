@@ -9,7 +9,7 @@ transition: fade
 
 ::subtitle::
 
-The input to <span class="evenet-wordmark">EveNet</span>: reconstructed objects, not detector hits
+Reconstructed objects of one collision, as an analysis uses them
 
 ::stage::
 

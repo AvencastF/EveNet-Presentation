@@ -16,7 +16,7 @@ const years = [
 const max = 26
 </script>
 
-# The HEP literature: two families, growing fast
+# Foundation models, LLMs and agents in the HEP literature
 
 ::top::
 

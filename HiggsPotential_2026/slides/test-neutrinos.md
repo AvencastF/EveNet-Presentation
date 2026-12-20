@@ -4,7 +4,7 @@ part: 2
 clicks: 3
 ---
 
-# Test 4: invisible neutrinos and quantum entanglement
+# Test 4: neutrino reconstruction and entanglement in <LaTeX formula="t\bar t" /> dilepton
 
 ::subtitle::
 

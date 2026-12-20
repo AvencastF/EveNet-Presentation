@@ -5,7 +5,7 @@ part: 2
 cols: 1fr 1.04fr
 ---
 
-# What we learned, and what it means for ML in HEP
+# Lessons for ML in HEP
 
 ::left::
 

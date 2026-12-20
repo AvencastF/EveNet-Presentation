@@ -9,7 +9,7 @@ transition: fade
 
 ::subtitle::
 
-Discriminative tasks: the three questions every analysis asks
+Discriminative tasks: three questions about the same event
 
 ::stage::
 

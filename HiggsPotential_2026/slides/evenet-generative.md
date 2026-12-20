@@ -9,7 +9,7 @@ transition: fade
 
 ::subtitle::
 
-Diffusion decoders: a distribution of consistent answers, not one guess
+Diffusion decoders: a distribution of answers, not a single one
 
 ::stage::
 
