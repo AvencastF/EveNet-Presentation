@@ -3,16 +3,16 @@
 // Numbers: EveNet paper (Nat. Mach. Intell. 8, 1682), Figs. 2-5 and text.
 defineProps({ step: { type: Number, default: 0 } })
 const tests = [
-  { tag: 'Q1', data: 'full detector simulation', title: 'Search at 121 masses', f: 'X\\to YH\\to b\\bar b\\,WW^*',
+  { tag: 'Reuse', data: 'full detector simulation', title: 'Search at 121 masses', f: 'X\\to YH\\to b\\bar b\\,WW^*',
     asks: 'Many related searches, few signal examples each', how: 'Fine-tune 121 classifiers, one per assumed mass', heads: [['cls', 'Classification']], metric: 'Gain in max SIC', better: 'grid average', gains: true,
     rows: [['vs TabPFN', 10, '+10%'], ['vs XGBoost', 20, '+20%'], ['vs no pretraining', 50, '+50%']], max: 55, gain: '+20%', vs: 'XGBoost', refs: [['TabPFN: Nature 637 (2025) 319', 'https://doi.org/10.1038/s41586-024-08328-6'], ['SIC: JHEP 04 (2011) 069', 'https://doi.org/10.1007/JHEP04(2011)069']] },
   { tag: 'Real data', data: 'CMS collision data', title: 'Rediscovery in data', f: '\\Upsilon\\to\\mu^+\\mu^-',
     asks: 'Pretrained on simulation, used on real collisions', how: 'Learn the background from the data, look for an excess', heads: [['ssl', 'Self-supervised generation']], metric: 'Local significance', better: '↑ better',
     rows: [['Published', 6.4, '6.4σ'], ['No pretraining', 1.5, '1.5σ'], ['EveNet-Full', 7.6, '7.6σ']], max: 8.2, gain: '+1.2σ', vs: 'published analysis', refs: [['Phys. Rev. Lett. 135 (2025) 021902', 'https://doi.org/10.1103/vvv3-5kkl']] },
-  { tag: 'Q1', data: 'fast simulation', title: 'Exotic Higgs decay', f: 'H\\to aa\\to 4b',
+  { tag: 'Reuse', data: 'fast simulation', title: 'Exotic Higgs decay', f: 'H\\to aa\\to 4b',
     asks: 'A signal never seen in pretraining', how: 'Fine-tune as a signal-against-background classifier', heads: [['cls', 'Classification']], metric: 'Sensitivity (max SIC)', better: '↑ better',
     rows: [['SPANet', 1.4, '1.4'], ['No pretraining', 1.6, '1.6'], ['EveNet-Full', 4.1, '4.1']], max: 4.4, gain: '2.9×', vs: 'SPANet', refs: [['Commun. Phys. 7 (2024) 139', 'https://doi.org/10.1038/s42005-024-01627-4'], ['SIC: JHEP 04 (2011) 069', 'https://doi.org/10.1007/JHEP04(2011)069']] },
-  { tag: 'Q2', data: 'fast simulation', title: 'Quantum entanglement', f: 't\\bar t\\to b\\ell\\nu\\,b\\ell\\nu',
+  { tag: 'Infer', data: 'fast simulation', title: 'Quantum entanglement', f: 't\\bar t\\to b\\ell\\nu\\,b\\ell\\nu',
     asks: 'Precision when two neutrinos are invisible', how: 'Match the jets, sample the neutrinos, measure the spins', heads: [['asg', 'Assignment'], ['sup', 'Supervised generation']], metric: 'Uncertainty on Δ', better: '↓ better',
     rows: [['Published', 5.26, '5.26%'], ['No pretraining', 3.44, '3.44%'], ['EveNet-Full', 3.33, '3.33%']], max: 5.7, gain: '−37%', vs: 'published; method + pretraining', refs: [['Eur. Phys. J. C 82 (2022) 285', 'https://doi.org/10.1140/epjc/s10052-022-10245-9']] },
 ]

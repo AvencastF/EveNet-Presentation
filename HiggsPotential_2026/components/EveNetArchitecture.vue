@@ -294,7 +294,7 @@ onBeforeUnmount(() => { transition?.cancel(); loop?.cancel(); media?.removeEvent
         <circle v-for="(p,i) in particles" :key="i" :cx="p.x" :cy="p.y" :r="3+kick(i)" fill="var(--model-fg)" />
         <path d="M133 170 H201 M20 324 H173 Q190 324 190 292 V250 H201" class="wire" />
         <path d="M133 170 H201 M20 324 H173 Q190 324 190 292 V250 H201" stroke="var(--model-fg)" fill="none" stroke-width="3" pathLength="100" stroke-dasharray="9 91" :stroke-dashoffset="-ambient.cycle*100" :style="{opacity:.8}" />
-        <text x="22" y="352" class="small">Global conditions</text>
+        <text x="22" y="352" class="small">Global context</text>
         <g v-for="i in 2" :key="i" :transform="`translate(0 ${(i===1?-1:1)*unpack*145})`">
           <path :d="i===1?'M201 180 V87 L223 65 H617 L639 87 V180 Z':'M201 180 V273 L223 295 H617 L639 273 V180 Z'" fill="var(--model-shell)" />
           <path :d="i===1?'M201 178 V87 L223 65 H617 L639 87 V178':'M201 182 V273 L223 295 H617 L639 273 V182'" fill="none" stroke="var(--model-muted)" stroke-width="1.5" />

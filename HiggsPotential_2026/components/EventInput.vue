@@ -21,8 +21,8 @@ const cloud = Array.from({ length: 24 }, (_, i) => {
 const captions = [
   'One collision: a handful of reconstructed particles',
   'Each particle becomes one token: momentum, type, charge, tags',
-  'An unordered set of any length, a point cloud, plus a few global quantities',
-  'This set, with its global quantities, is what enters the model',
+  'An unordered set of any length, a point cloud, plus a global context',
+  'This set, with its global context, is what enters the model',
 ]
 const caption = computed(() => captions[Math.min(props.step, 3)])
 </script>
@@ -82,7 +82,7 @@ const caption = computed(() => captions[Math.min(props.step, 3)])
       <g class="handover" :transform="`translate(${NEXT.x} ${NEXT.y}) scale(${NEXT.k})`">
         <text x="22" y="69" class="label">EVENT INPUT</text>
         <path d="M133 170 H201 M20 324 H173 Q190 324 190 292 V250 H201" class="wire" pathLength="1" />
-        <text x="22" y="352" class="small next">Global conditions</text>
+        <text x="22" y="352" class="small next">Global context</text>
         <circle v-for="(p, i) in cloud" :key="i" :cx="p.tx" :cy="p.ty" r="3.4" class="grain" :style="{ '--dx': p.dx + 'px', '--dy': p.dy + 'px', '--c': p.c, '--d': p.d + 's' }" />
       </g>
     </svg>
